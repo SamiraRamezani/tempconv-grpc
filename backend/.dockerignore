@@ -1,0 +1,5 @@
+.git/
+*.exe
+tempconv
+.gitignore
+*_test.go

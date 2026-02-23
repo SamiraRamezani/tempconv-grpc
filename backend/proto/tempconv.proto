@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package tempconv;
+
+option go_package = "tempconv/proto;proto";
+
+service TempConvService {
+  rpc CelsiusToFahrenheit (CelsiusRequest) returns (FahrenheitReply);
+  rpc FahrenheitToCelsius (FahrenheitRequest) returns (CelsiusReply);
+}
+
+message CelsiusRequest {
+  double value = 1;
+}
+
+message FahrenheitRequest {
+  double value = 1;
+}
+
+message FahrenheitReply {
+  double value = 1;
+}
+
+message CelsiusReply {
+  double value = 1;
+}
+

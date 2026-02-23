@@ -1,0 +1,6 @@
+build/
+.dart_tool/
+.git/
+*.iml
+.gitignore
+README.md

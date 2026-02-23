@@ -1,0 +1,20 @@
+# Local full stack: frontend proxies API to backend.
+# Run: docker compose up --build
+# Open http://localhost (frontend nginx proxies /convert/ and /health to backend)
+services:
+  backend:
+    build:
+      context: ./backend
+      platforms:
+        - linux/amd64
+    ports:
+      - "8080:8080"
+  frontend:
+    build:
+      context: ./frontend
+      platforms:
+        - linux/amd64
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
